@@ -67,3 +67,9 @@ input,select,textarea{max-width:100%;font-size:16px}
   .contentgrid{grid-template-columns:190px minmax(0,1fr);gap:22px}
   .footergrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* WABA Guide brand identity */
+.brand{display:inline-flex;align-items:center;gap:0;min-width:0}
+.brand-logo{display:block;width:clamp(156px,19vw,208px);height:auto;max-height:54px;object-fit:contain}
+.brand-logo-dark{width:clamp(150px,18vw,196px)}
+@media(max-width:760px){.brand-logo{width:158px;max-height:46px}.brand-logo-dark{width:150px}}
